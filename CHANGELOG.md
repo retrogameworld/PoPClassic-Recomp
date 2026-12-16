@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1 (2026-12-17)
+- Clean install folder: the first start packs everything the game reads (the unpacked game, the smoothed
+  ledge-hang animation, HD textures, PlayStation icons, achievement sound) into data\data.pak, read in place by the
+  game. The folder holds PoPClassic.exe, Settings.exe, pop_settings.toml, saves\ and data\ only.
+- The game program moved to data\ (pop.exe + DLLs); the one-time setup lives in data\setup and deletes itself
+  once the HD textures are built.
+
 ## v1.0 (2026-12-17)
 - First release: Prince of Persia Classic (Xbox 360 / Xbox Live Arcade) as a native Windows game (static
   recompilation, Direct3D 12), set up from the player's own copy by PoPClassic.exe on the first start (check,

@@ -18,6 +18,13 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.1
+
+  - Clean folder: everything the game reads (game files, smoothed animation, HD textures, PlayStation icons,
+    achievement sound) is packed into one file, data\data.pak, next to the game program in the data folder.
+    No loose pictures, sounds or game files any more.
+  - The setup files (data\setup: the small Python, the upscaler) delete themselves once the HD textures are built.
+
 ## WHAT'S NEW IN v1.0
 
   - First public release. See CHANGELOG.md.
@@ -32,14 +39,15 @@ with Direct3D 12. No emulator runs underneath it.
      Xbox Live Arcade games come as a package, not as an ISO.
   3. Double-click **PoPClassic.exe**. The first time, a window opens and:
        - checks that your game is the exact version this port was made from,
-       - unpacks it into the game folder,
+       - unpacks it into **data\data.pak** (one packed file: game files, HD textures, icons, sound),
        - smooths the prince's ledge-hang animation (see below),
        - asks whether to build the HD textures now: your graphics card upscales the game's textures once with
          Real-ESRGAN, roughly 20 to 60 minutes. Say no to play straight away with the original textures; switch
          "HD textures" on in Settings.exe later and start the game to build them then.
      Then the game starts.
-  4. From then on PoPClassic.exe starts the game directly. Change options with **Settings.exe** (it has a Play
-     button too). The game files in the game folder stay where they are; nothing is sent anywhere.
+  4. From then on PoPClassic.exe starts the game directly, and the setup files (data\setup, ~110 MB) delete
+     themselves once the HD textures are built. Your package in the game folder is not needed any more. Change options with **Settings.exe** (it has a Play
+     button too). Nothing is sent anywhere.
 
 ## HOW TO PLAY
 
@@ -128,14 +136,15 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
 
 ## WHAT'S IN THE FOLDER
 
-    PoPClassic.exe       starts the game (and runs the one-time import the first time)
+    PoPClassic.exe       starts the game (and runs the one-time setup the first time)
     Settings.exe         the settings window
     pop_settings.toml    your settings
-    bin\                 the game program (pop.exe and its DLLs)
-    game\                your game files (you put them here)
+    game\                put your game package here for the first start
     saves\               save profiles, saved games, achievements, leaderboards (made on the first start)
-    texture_pack\        the HD textures made on your PC
-    tools\               the one-time import: a small Python, the AI upscaler (Real-ESRGAN), texconv
+    data\                the game program (pop.exe + DLLs) and data.pak, made by the first start from your own
+                         game: game files, smoothed animation, HD textures, PlayStation icons, achievement sound
+    data\setup\          the one-time setup (a small Python, the AI upscaler Real-ESRGAN, texconv) - deleted
+                         automatically once the HD textures are built
 
 ## REQUIREMENTS
 
