@@ -18,6 +18,15 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.2
+
+  - Keyboard play works, on by default (see KEYBOARD). Before, the keyboard could not get past the title screen,
+    even when turned on in the F4 overlay.
+  - Keyboard icons: press a key and every button prompt, hint and the CONTROLS screen show the keyboard keys; pick up
+    the controller and they switch back.
+  - The numpad moves the prince too (8 4 6 2, with 7 9 1 3 for diagonals).
+  - Fixed a crash at start that could happen on the first start after an update.
+
 ## WHAT'S NEW IN v1.1
 
   - Clean folder: everything the game reads (game files, smoothed animation, HD textures, PlayStation icons,
@@ -52,7 +61,7 @@ with Direct3D 12. No emulator runs underneath it.
 ## HOW TO PLAY
 
   - A controller is recommended (DualSense, DualShock 4, Xbox or any SDL-supported pad); button icons follow the
-    controller you use.
+    controller you use. The keyboard works too (see KEYBOARD).
   - F11 = window / full screen, F9 = FPS counter, main menu EXIT GAME or Alt+F4 = quit.
   - Settings.exe: every option, with High / Medium / Low presets and Max frame rate (60 or 120). The same options
     are in the game: HELP & OPTIONS > SETTINGS > PROFILES & PC OPTIONS > PC SETTINGS; options that need a restart
@@ -119,6 +128,27 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
   - **Health bars stay on screen in fights:** the original slid them away whenever a hint was shown, including the
     fight tutorials.
   - Skip the boot logos with A / Cross. The mouse cursor hides while you play.
+
+## KEYBOARD
+
+  Keyboard play is on by default, next to any controller (no setting to turn on):
+
+  | Key | Controller button | In the game |
+  |---|---|---|
+  | Arrow keys, W A S D or numpad | Left stick | Move, run, climb, crouch (numpad 7 9 1 3: diagonals) |
+  | Space or Enter | A / Cross | Jump, accept |
+  | C or Backspace | B / Circle | Roll, back |
+  | X or J | X / Square | Sword |
+  | V | Y / Triangle | |
+  | E | Right trigger | Grab a ledge |
+  | Q | Left trigger | |
+  | 1 / 3 | LB / RB | |
+  | Escape | Start | Pause |
+  | Tab | Back | |
+
+  While you play with the keyboard, the button icons show the keys (the game's prompts and hints, the menus and a
+  keyboard version of the CONTROLS screen), and switch back as soon as you use the controller. Keys can be changed
+  in the F4 overlay (Input > Keybinds); the icons show the default keys.
 
 ## PC POLISH
 

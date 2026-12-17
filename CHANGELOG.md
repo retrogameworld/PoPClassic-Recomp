@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2 (2026-12-17)
+- Keyboard play: on by default next to any controller, with keys made for this game (arrows / WASD move,
+  Space or Enter jump and accept, C roll, X sword, E grab ledge, Escape pause). The keyboard now also drives the
+  menus: it sent no button events ("keystrokes"), which the title screen and menus read, so it could not get past
+  "PRESS (A) TO CONTINUE" even when turned on in the F4 overlay.
+- Keyboard icons: with button icons on auto, pressing a key switches every prompt to keyboard keys (the font's button
+  icons, hints like "PRESS E TO GRAB A LEDGE", the port's menus, a keyboard CONTROLS diagram); the controller switches
+  them back. The keys are drawn by the setup next to the PlayStation icons; an existing install gets them when this
+  version is unpacked over it (PoPClassic.exe adds them to data.pak in a few seconds).
+- Numpad movement: 8 4 6 2, 5 = down, 7 9 1 3 = diagonals.
+- Fixed a crash at start (guest read at 0x8FA43850), seen on the first start after files changed: the game drew its
+  boot logo screen once before setting it up, with a leftover logo index; depending on what was in that memory it
+  read an unmapped address. That one draw is now skipped.
+
 ## v1.1 (2026-12-17)
 - Clean install folder: the first start packs everything the game reads (the unpacked game, the smoothed
   ledge-hang animation, HD textures, PlayStation icons, achievement sound) into data\data.pak, read in place by the
