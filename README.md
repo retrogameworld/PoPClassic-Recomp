@@ -18,6 +18,10 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.2.1
+
+  - Fixed the guard's health bar sometimes staying on screen after he was killed.
+
 ## WHAT'S NEW IN v1.2
 
   - Keyboard play works, on by default (see KEYBOARD). Before, the keyboard could not get past the title screen,

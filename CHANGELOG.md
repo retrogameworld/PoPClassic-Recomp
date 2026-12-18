@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.1 (2026-12-18)
+- Fixed the guard's health bar sometimes staying on screen after he was killed. The game keeps sending the guard's
+  empty health slots for a while after a kill, and the port's "keep the health bars up in fights" fix took them for
+  a fight still going on, so both bars stayed up. The empty row of a guard who is down is no longer drawn; combat
+  itself was never affected.
+
 ## v1.2 (2026-12-17)
 - Keyboard play: on by default next to any controller, with keys made for this game (arrows / WASD move,
   Space or Enter jump and accept, C roll, X sword, E grab ledge, Escape pause). The keyboard now also drives the
