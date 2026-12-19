@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.3 (2026-12-19)
+- Parry moved to Triangle / Y (V on the keyboard). The Xbox 360 game put sword parry on Cross / A together with
+  jump; it now has its own button, and during a fight that button only parries (its show time / health action is
+  off while a guard is on screen). The fight hint shows the new button.
+- Control remapping: the four face-button actions (jump, roll, sword, time & health) and the parry button can be put
+  on any face button, and every keyboard action (jump, roll, sword, time & health, grab ledge, walk, pause) can get any
+  key. In the game: SETTINGS > PROFILES & PC OPTIONS > CONTROLS (applies at once, with a reset to defaults); in
+  Settings.exe: Controls. Hints follow the layout. Return and Backspace always work as accept and back in menus.
+- Right stick rolls: a flick left or right makes the prince roll that way, from standing (turning him if needed) or
+  while running, using the game's own roll (animation, collision and gravity unchanged).
+- Short taps on the d-pad or the left stick now walk instead of starting a run, so small steps near ledges and traps
+  are safe; holding a direction runs as before.
+- Blood: the blood pool the game draws under a fallen guard or the prince lay almost entirely under the body. It is
+  now wider, lifted off the floor and dark red, so it shows around the body.
+- When a controller is connected, the first screens show its buttons (a key still held from starting the game no
+  longer switches the icons to the keyboard).
+
 ## v1.2.1 (2026-12-18)
 - Fixed the guard's health bar sometimes staying on screen after he was killed. The game keeps sending the guard's
   empty health slots for a while after a kill, and the port's "keep the health bars up in fights" fix took them for

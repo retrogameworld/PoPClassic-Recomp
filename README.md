@@ -18,6 +18,20 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.3
+
+  - **Parry is on Triangle / Y** (V on the keyboard). The original game put it on Cross / A together with jump; the
+    fight hints show the new button.
+  - **Remap the controls:** controller buttons and keyboard keys, in the game (SETTINGS > PROFILES & PC OPTIONS >
+    CONTROLS, applies at once) and in Settings.exe.
+  - **Roll with the right stick:** flick it left or right and the prince rolls that way, from standing or running.
+  - **Short taps walk:** quick taps on the d-pad or left stick walk instead of starting a run (safer near ledges and
+    traps); holding a direction runs as before.
+  - **Blood:** the dark-red blood pool under a fallen guard or the prince is now visible (the game drew it hidden
+    under the body).
+  - The first screen shows controller buttons when a controller is connected (before, the key that started the game
+    could switch the icons to the keyboard).
+
 ## WHAT'S NEW IN v1.2.1
 
   - Fixed the guard's health bar sometimes staying on screen after he was killed.
@@ -112,6 +126,7 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
   - **Faster GPU path:** above 720p the picture is drawn once without the game's 4x MSAA, which the console drew in
     4 strips (less than half the draw calls; the extra resolution smooths the edges instead). Lighter floor
     reflection options, whole-target clears and direct resolves.
+  - **Visible blood:** the blood pool under a fallen character is widened and darkened so it shows around the body.
   - Holds **120 fps at real 1080p on a ROG Ally X** handheld, and 120 fps at native 4K on desktop graphics cards.
   - Anti-aliasing (MSAA auto / on / off), FXAA, texture filtering up to 16x, floor reflections (low / optimized /
     original), sharpened upscaling (AMD CAS).
@@ -129,6 +144,10 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
     often stops short. Full tilt now starts at 88%, small trigger touches are ignored, and quick stick pushes are
     read correctly.
   - **The d-pad moves the prince** (it did nothing on the Xbox 360).
+  - **Parry on Triangle / Y** instead of Cross / A (where it shared the button with jump), **right-stick rolls**
+    (flick left or right) and **short taps walk** (holding runs).
+  - **Remapping:** every face-button action and every keyboard key can be changed, in the game (SETTINGS >
+    PROFILES & PC OPTIONS > CONTROLS) or in Settings.exe.
   - **Health bars stay on screen in fights:** the original slid them away whenever a hint was shown, including the
     fight tutorials.
   - Skip the boot logos with A / Cross. The mouse cursor hides while you play.
@@ -143,7 +162,7 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
   | Space or Enter | A / Cross | Jump, accept |
   | C or Backspace | B / Circle | Roll, back |
   | X or J | X / Square | Sword |
-  | V | Y / Triangle | |
+  | V | Y / Triangle | Parry, show time & health |
   | E | Right trigger | Grab a ledge |
   | Q | Left trigger | |
   | 1 / 3 | LB / RB | |
@@ -152,7 +171,7 @@ makes the whole game run fast. This port draws **120 real frames a second** and 
 
   While you play with the keyboard, the button icons show the keys (the game's prompts and hints, the menus and a
   keyboard version of the CONTROLS screen), and switch back as soon as you use the controller. Keys can be changed
-  in the F4 overlay (Input > Keybinds); the icons show the default keys.
+  in the game (SETTINGS > PROFILES & PC OPTIONS > CONTROLS) or in Settings.exe; the icons show the default keys.
 
 ## PC POLISH
 
