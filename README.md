@@ -18,6 +18,11 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.3.1
+
+  - Adjusted the palace camera framing to stop a bright strip from flashing at the top of the screen during climbs.
+  - Fixed a bug that left both health bars and their glow on screen after a guard fell to his death or landed on spikes.
+
 ## WHAT'S NEW IN v1.3
 
   - **Parry is on Triangle / Y** (V on the keyboard). The original game put it on Cross / A together with jump; the

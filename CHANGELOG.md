@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.1 (2026-12-20)
+- Adjusted the palace camera framing to stop a bright strip from flashing at the top of the screen during climbs.
+- Fixed a bug that left both health bars and their glow on screen after a guard fell to his death or landed on spikes.
+
 ## v1.3 (2026-12-19)
 - Parry moved to Triangle / Y (V on the keyboard). The Xbox 360 game put sword parry on Cross / A together with
   jump; it now has its own button, and during a fight that button only parries (its show time / health action is
