@@ -18,6 +18,11 @@ with Direct3D 12. No emulator runs underneath it.
 
 *All pictures: native 4K (3840 x 2160) with the HD textures made by the first start.*
 
+## WHAT'S NEW IN v1.3.2
+
+  - The title and story screens now show a keyboard option alongside the controller button. With default controls, press **Enter** or **Space** to continue. The X in a circle means PlayStation Cross. The keyboard X key still controls the sword. (#2)
+  - Automatic logs in `data/logs` now cover the latest 20 runs, including the current one. A large log can span several files. **Move any older logs you want to keep out of that folder before the first launch after updating.** (#1)
+
 ## WHAT'S NEW IN v1.3.1
 
   - Adjusted the palace camera framing to stop a bright strip from flashing at the top of the screen during climbs.
